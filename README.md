@@ -4,7 +4,7 @@ A live visualization of Munich's tram network, featuring real-time tracking, an 
 
 ## Features
 - **Real-time Tram Tracking**: Fetches live data from MVG to animate trams on the map.
-- **Generative Audio**: Plays dynamic, harmonious sounds (warm jazz or traditional Bavarian) when trams arrive at stations.
+- **Generative Audio**: Plays dynamic, harmonious sounds when trams arrive at stations.
 - **Dynamic Map Filtering**: Toggle between light and dark (neon) themes, and enable/disable the map layer.
 
 ## Prerequisites
