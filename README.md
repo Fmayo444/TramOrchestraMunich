@@ -45,5 +45,8 @@ A live visualization of Munich's tram network, featuring real-time tracking, an 
 - `*.geojson`: Geographic data for Munich's boundaries, tram tracks, and stations.
 - `tram_lookup.json`: Precomputed route dictionary.
 
+## Screenshots
+<img width="1915" height="952" alt="Screenshot From 2026-05-26 20-24-24" src="https://github.com/user-attachments/assets/cb1ec66a-1069-4155-a431-a26bf5809fac" />
+
 ## Notes
 - To hear the generative audio, make sure to click the sound icon and interact with the page to initialize the Web Audio API. iOS users should make sure their device is not muted via the hardware switch.
