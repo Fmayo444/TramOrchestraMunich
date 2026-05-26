@@ -1,0 +1,477 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #0a0a0a;
+  /* Very dark grey, almost black */
+  overflow: hidden;
+  /* Prevent scrolling */
+}
+
+#map {
+  width: 100vw;
+  height: 100vh;
+}
+
+/* This styles the tracks we are about to draw */
+.track-line {
+  fill: none;
+  stroke: #2a2a2a;
+  /* Subtle grey for the rails */
+  stroke-width: 1.5px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+/* Position the strip on the left side, floating above the map */
+#score-strip {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  width: 250px;
+  background: transparent;
+  color: #eeeeee;
+  font-family: system-ui, -apple-system, sans-serif;
+  pointer-events: none;
+  /* Lets you click through it to the map */
+  z-index: 10;
+}
+
+.tram-counter {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  color: #888888;
+  margin-bottom: 32px;
+  font-weight: 700;
+}
+
+.tram-counter #tram-count {
+  font-size: 1.2rem;
+  color: #ffffff;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-right: 4px;
+}
+
+.score-kicker {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  color: #888888;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #333333;
+  padding-bottom: 5px;
+}
+
+.score-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* The individual tram row design */
+.arrival-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  animation: fadeIn 0.5s ease-out;
+}
+
+.line-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  color: #000000;
+  font-size: 0.65rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.destination-text {
+  font-size: 0.85rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Enable clicking on the audio controller despite the container blocking clicks */
+#audio-control-container {
+  pointer-events: auto;
+  margin-bottom: 20px;
+}
+
+.audio-btn {
+  background: rgba(10, 10, 10, 0.6);
+  border: 1px solid #444444;
+  color: #888888;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  outline: none;
+}
+
+.audio-btn:hover {
+  border-color: #33a3ff;
+  color: #eeeeee;
+  box-shadow: 0 0 10px rgba(255, 51, 102, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Active glowing state for the audio orchestra button */
+.audio-btn.active {
+  border-color: #23acf7;
+  color: #287ef7;
+  background: rgba(51, 153, 255, 0.08);
+  box-shadow: 0 0 15px rgba(51, 153, 255, 0.6), inset 0 0 5px rgba(51, 153, 255, 0.2);
+  text-shadow: 0 0 4px rgba(51, 153, 255, 0.5);
+  animation: pulse-glow 2s infinite alternate;
+}
+
+.audio-btn.active:hover {
+  box-shadow: 0 0 20px rgba(51, 153, 255, 0.8), inset 0 0 8px rgba(51, 153, 255, 0.3);
+}
+
+@keyframes pulse-glow {
+  from {
+    box-shadow: 0 0 10px rgba(51, 153, 255, 0.4);
+  }
+
+  to {
+    box-shadow: 0 0 20px rgba(51, 153, 255, 0.7);
+  }
+}
+
+/* --- Tooltip --- */
+.glass-tooltip {
+  background: rgba(10, 10, 10, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  color: #ffffff;
+  padding: 6px 10px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5), 0 0 10px rgba(255, 51, 102, 0.2);
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+  z-index: 1000;
+}
+
+/* --- Control Toggles --- */
+.control-toggles {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+  z-index: 100;
+}
+
+.glass-toggle-btn {
+  background: rgba(10, 10, 10, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  color: #888888;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.glass-toggle-btn:hover {
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.glass-toggle-btn.active {
+  border-color: rgba(0, 176, 255, 0.6);
+  color: #00b0ff;
+  box-shadow: 0 0 15px rgba(0, 176, 255, 0.4);
+}
+
+/* --- LIGHT MODE OVERRIDES --- */
+body {
+  transition: background-color 0.5s ease;
+}
+
+.track-line {
+  transition: stroke 0.5s ease;
+}
+
+body.light-mode {
+  background-color: #f4f4f9;
+}
+
+body.light-mode .track-line {
+  stroke: #d8d8d8;
+}
+
+body.light-mode #score-strip {
+  color: #222222;
+}
+
+body.light-mode .tram-counter #tram-count {
+  color: #222222;
+}
+
+body.light-mode .score-kicker {
+  color: #666666;
+  border-bottom: 1px solid #cccccc;
+}
+
+body.light-mode .line-badge {
+  color: #ffffff;
+}
+
+body.light-mode .audio-btn,
+body.light-mode .glass-toggle-btn {
+  background: rgba(255, 255, 255, 0.7);
+  border-color: rgba(0, 0, 0, 0.15);
+  color: #666666;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+body.light-mode .audio-btn:hover,
+body.light-mode .glass-toggle-btn:hover {
+  border-color: rgba(0, 0, 0, 0.3);
+  color: #222222;
+}
+
+body.light-mode .audio-btn.active,
+body.light-mode .glass-toggle-btn.active {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+body.light-mode .glass-tooltip {
+  background: rgba(255, 255, 255, 0.95);
+  border-color: rgba(0, 0, 0, 0.15);
+  color: #222222;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* SVG Presentation Attribute Overrides */
+body.light-mode .city-boundary {
+  fill: rgba(0, 0, 0, 0.04) !important;
+  stroke: #cccccc !important;
+}
+
+body.light-mode #stations-layer circle {
+  fill: #aaaaaa !important;
+}
+
+/* Map Boundary Area Shading (Dark Mode) */
+.city-boundary {
+  fill: rgba(255, 255, 255, 0.03) !important;
+}
+
+/* OpenStreetMap Tiles Dark/Light Mode Filters */
+#tiles-layer {
+  /* Default to dark mode beautiful filter */
+  filter: invert(1) hue-rotate(180deg) brightness(85%) contrast(110%);
+  transition: filter 0.5s ease;
+}
+
+body.light-mode #tiles-layer {
+  /* Light mode beautiful map */
+  filter: brightness(98%) contrast(105%) grayscale(20%);
+}
+
+/* --- Legend Styles --- */
+#map-legend {
+  position: absolute;
+  top: 50%;
+  right: 40px;
+  transform: translateY(-50%);
+  background: rgba(10, 10, 10, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 16px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 100;
+  max-height: 80vh;
+  overflow-y: auto;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.legend-title {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: #888888;
+  border-bottom: 1px solid #333333;
+  padding-bottom: 8px;
+  font-weight: 700;
+}
+
+.legend-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.legend-text {
+  font-size: 0.8rem;
+  color: #dddddd;
+}
+
+/* Light mode legend overrides */
+body.light-mode #map-legend {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+body.light-mode .legend-title {
+  color: #666666;
+  border-color: #dddddd;
+}
+
+body.light-mode .legend-text {
+  color: #333333;
+}
+
+/* --- Info Modal Styles --- */
+#info-modal {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 500px;
+  background: rgba(10, 10, 10, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 32px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
+  z-index: 200;
+  color: #eeeeee;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#info-modal h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 12px;
+}
+
+.info-content {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cccccc;
+  outline: none; /* For contenteditable */
+  min-height: 100px;
+}
+
+.info-content p {
+  margin-bottom: 12px;
+}
+
+.info-content:focus {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 8px;
+  margin: -8px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: #888888;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.close-btn:hover {
+  color: #ffffff;
+}
+
+/* Light mode overrides for Modal */
+body.light-mode #info-modal {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(0, 0, 0, 0.1);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  color: #333333;
+}
+
+body.light-mode #info-modal h2 {
+  color: #111111;
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+body.light-mode .info-content {
+  color: #444444;
+}
+
+body.light-mode .info-content:focus {
+  background: rgba(0, 0, 0, 0.03);
+}
+
+body.light-mode .close-btn {
+  color: #999999;
+}
+
+body.light-mode .close-btn:hover {
+  color: #111111;
+}

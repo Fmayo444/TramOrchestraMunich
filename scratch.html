@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-tile@1"></script>
+  <style>
+    body { background: #0a0a0a; margin: 0; overflow: hidden; }
+    .city-boundary { fill: rgba(255,255,255,0.03); stroke: #333; stroke-width: 2px; stroke-dasharray: 4,4; }
+  </style>
+</head>
+<body>
+  <svg width="800" height="600" id="map"></svg>
+  <script>
+    const width = 800;
+    const height = 600;
+    const svg = d3.select("#map");
+    
+    d3.json("munich_boundary.geojson").then(boundaryData => {
+        const projection = d3.geoMercator()
+          .fitSize([width, height], boundaryData);
+          
+        const pathGenerator = d3.geoPath().projection(projection);
+        
+        const defs = svg.append("defs");
+        const clipPath = defs.append("clipPath").attr("id", "munich-clip");
+        const clipTransform = clipPath.append("g").attr("id", "clip-transform");
+        clipTransform.selectAll("path")
+            .data(boundaryData.features)
+            .enter().append("path").attr("d", pathGenerator);
+            
+        const tilesLayer = svg.append("g")
+            .attr("id", "tiles-layer")
+            .attr("clip-path", "url(#munich-clip)")
+            .style("filter", "invert(1) hue-rotate(180deg) brightness(80%)");
+            
+        const mapContainer = svg.append("g").attr("id", "map-container");
+        mapContainer.append("g").attr("id", "boundary-layer")
+            .selectAll("path")
+            .data(boundaryData.features)
+            .enter().append("path").attr("d", pathGenerator).attr("class", "city-boundary");
+            
+        const tile = d3.tile()
+            .size([width, height])
+            .scale(projection.scale() * 2 * Math.PI)
+            .translate(projection([0, 0]));
+            
+        function renderTiles(transform) {
+            const tiles = tile
+                .scale(transform.k * projection.scale() * 2 * Math.PI)
+                .translate([
+                    transform.x + transform.k * projection.translate()[0],
+                    transform.y + transform.k * projection.translate()[1]
+                ])();
+                
+            const image = tilesLayer.selectAll("image")
+                .data(tiles, d => d);
+                
+            image.exit().remove();
+            
+            image.enter().append("image")
+                .attr("href", d => `https://tile.openstreetmap.org/${d[2]}/${d[0]}/${d[1]}.png`)
+                .merge(image)
+                .attr("x", d => Math.round((d[0] + tiles.translate[0]) * tiles.scale))
+                .attr("y", d => Math.round((d[1] + tiles.translate[1]) * tiles.scale))
+                .attr("width", tiles.scale)
+                .attr("height", tiles.scale);
+        }
+        
+        const zoom = d3.zoom().scaleExtent([0.5, 10]).on("zoom", (e) => {
+            mapContainer.attr("transform", e.transform);
+            d3.select("#clip-transform").attr("transform", e.transform);
+            renderTiles(e.transform);
+        });
+        svg.call(zoom);
+        
+        renderTiles(d3.zoomIdentity);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,5206 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-05-24T10:10:13Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/26043409",
+        "description": "Trappentreustraße, Stop Tram 18/19/N19 Richtung Gondrellplatz/Pasing",
+        "name": "Trappentreustraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5351608,
+          48.139991
+        ]
+      },
+      "id": "node/26043409"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/34506272",
+        "description": "Gondrellplatz, Stop Tram 18 Endhaltestelle/Richtung St. Emmeram",
+        "name": "Gondrellplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:1554:1:1",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4901708,
+          48.1244666
+        ]
+      },
+      "id": "node/34506272"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/82762920",
+        "description": "Holzapfelstraße, Stop Tram 18/19/N19 Richtung Gondrellplatz/Pasing",
+        "name": "Holzapfelstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5465872,
+          48.139309
+        ]
+      },
+      "id": "node/82762920"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/201346354",
+        "description": "Westbad, Stop Tram 19/N19 Richtung Pasing",
+        "name": "Westbad",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4753894,
+          48.14229
+        ]
+      },
+      "id": "node/201346354"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/202832670",
+        "description": "Nordbad, Stop Tram 27/N27 Richtung Petuelring",
+        "mvv:zone": "M",
+        "name": "Nordbad",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "3",
+        "ref:IFOPT": "de:09162:34:3:3",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5635995,
+          48.161515
+        ]
+      },
+      "id": "node/202832670"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/202879541",
+        "description": "Hochschule München (Lothstraße)",
+        "name": "Hochschule München (Lothstraße)",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "ref:IFOPT": "de:09162:12:2:2",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5541768,
+          48.1540281
+        ]
+      },
+      "id": "node/202879541"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/202912613",
+        "description": "Schwanseestraße, Stop Tram 17 Richtung Amalienburgstraße und Ausstieg Tram 17 (Endhaltestelle)",
+        "name": "Schwanseestraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5967781,
+          48.1033118
+        ]
+      },
+      "id": "node/202912613"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/203210007",
+        "departures_board": "timetable",
+        "description": "Isartor, Stop Tram 16/N17 Richtung St.Emmeram/Effnerplatz",
+        "name": "Isartor",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "network:wikipedia": "de:Münchner Verkehrs- und Tarifverbund",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Isartor, München",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5832489,
+          48.1333258
+        ]
+      },
+      "id": "node/203210007"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/252269137",
+        "description": "Kurfürstenplatz, Stop Tram 27/28/N27",
+        "name": "Kurfürstenplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5749572,
+          48.1599519
+        ]
+      },
+      "id": "node/252269137"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/282755659",
+        "description": "Lautensackstraße, Stop Tram 18/19/N19 Richtung Gondrellplatz/Pasing",
+        "name": "Lautensackstraße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5181692,
+          48.139549
+        ]
+      },
+      "id": "node/282755659"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/283339678",
+        "description": "Dall'Armistraße, Stop Tram 17/N17 Richtung Amalienburgstraße",
+        "name": "Dall'Armistraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5114098,
+          48.1611858
+        ]
+      },
+      "id": "node/283339678"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/292919796",
+        "description": "Barthstraße, Stop Tram 18/19/N19 Richtung Gondrellplatz/Pasing",
+        "name": "Barthstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:64:2:1",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5304794,
+          48.1402844
+        ]
+      },
+      "id": "node/292919796"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/295532715",
+        "description": "Romanplatz, Stop Tram 17/N17 Richtung Amalienburgstraße und Ausstieg Tram 16 (Endhaltestelle)",
+        "name": "Romanplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5114849,
+          48.1552608
+        ]
+      },
+      "id": "node/295532715"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/295549560",
+        "description": "Hauptbahnhof Nord, Stop Tram 16/17/N17 Richtung Romanplatz/Amalienburgstraße",
+        "name": "Hauptbahnhof Nord",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5597512,
+          48.1413891
+        ]
+      },
+      "id": "node/295549560"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/295634098",
+        "description": "Kurfürstenplatz, Stop Tram 12 Richtung Scheidplatz",
+        "name": "Kurfürstenplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5740525,
+          48.1604366
+        ]
+      },
+      "id": "node/295634098"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/297255787",
+        "description": "Dall'Armistraße, Stop Tram 17/N16 Richtung Schwanseestraße/Effnerplatz",
+        "mvv:zone": "M",
+        "name": "Dall'Armistraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5113839,
+          48.1610078
+        ]
+      },
+      "id": "node/297255787"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/297278174",
+        "description": "Romanplatz, Stop Tram 16/17/N16 Richtung St. Emmeram/Schwanseestraße/Effnerplatz",
+        "name": "Romanplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5113463,
+          48.1547608
+        ]
+      },
+      "id": "node/297278174"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/344321466",
+        "description": "Hauptbahnhof, Stop Tram 16/17/19/N16/N19 Richtung Romanplatz/Amalienburgstraße/Berg am Laim (hinterer Steigbereich)",
+        "name": "Hauptbahnhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5610935,
+          48.1399545
+        ]
+      },
+      "id": "node/344321466"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/353285669",
+        "description": "Sandstraße, Tram 20/21/N20/22 Ri.Moosach/Hochschule München",
+        "name": "Sandstraße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Sandstraße, München",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5581254,
+          48.1505965
+        ]
+      },
+      "id": "node/353285669"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/372518938",
+        "bus": "yes",
+        "description": "Silberhornstraße, Stop Tram 15/25/N27 Richtung Großhesseloher Brücke/Grünwald, Derbolfinger Platz",
+        "name": "Silberhornstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "4",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5797423,
+          48.1154716
+        ]
+      },
+      "id": "node/372518938"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/378259497",
+        "description": "Klinikum Harlaching, Stop Tram 25/N27 Richtung Großhesseloher Brücke/Grünwald, Derbolfinger Platz",
+        "name": "Klinikum Harlaching",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5549522,
+          48.0870344
+        ]
+      },
+      "id": "node/378259497"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/401253916",
+        "description": "Nordbad, Stop Tram 12/27/N27 Ri.Scheidplatz/Sendinger Tor/Großhesseloher Brücke",
+        "name": "Nordbad",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "ref:IFOPT": "de:09162:34:2:2",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5645399,
+          48.1608963
+        ]
+      },
+      "id": "node/401253916"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/546198897",
+        "description": "Hochschule München (Lothstraße)",
+        "name": "Hochschule München (Lothstraße)",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:12:1:1",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5534798,
+          48.1545336
+        ]
+      },
+      "id": "node/546198897"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/546198923",
+        "description": "Sandstraße, Tram 20/21/22/N20 Ri.Karlsplatz(Stachus) Nord",
+        "name": "Sandstraße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5580756,
+          48.1506154
+        ]
+      },
+      "id": "node/546198923"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/573747914",
+        "name": "Ostbahnhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6034541,
+          48.1287422
+        ]
+      },
+      "id": "node/573747914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/595311116",
+        "bus": "yes",
+        "description": "Tram Stop 23 Ri.Münchner Freiheit/Bus Stop 59 Ri.Ackermannbogen",
+        "mvv:zone": "M",
+        "name": "Potsdamer Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5862313,
+          48.1666069
+        ]
+      },
+      "id": "node/595311116"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/595311119",
+        "description": "Parzivalplatz, Stop Tram 23 Richtung Münchner Freiheit",
+        "name": "Parzivalplatz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5859126,
+          48.1715687
+        ]
+      },
+      "id": "node/595311119"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/682303430",
+        "description": "Lautensackstraße, Stop Tram 18/19/N19 Richtung St. Emmeram/Berg am Laim/St.-Veit-Straße",
+        "name": "Lautensackstraße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5182583,
+          48.1396591
+        ]
+      },
+      "id": "node/682303430"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/739548517",
+        "description": "Trappentreustraße, Stop Tram 18/19/N19 Richtung St. Emmeram/St.-Veit-Straße",
+        "name": "Trappentreustraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5353071,
+          48.1399578
+        ]
+      },
+      "id": "node/739548517"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/846727538",
+        "description": "Westbad, Stop Tram 19/N19 Richtung Berg am Laim",
+        "name": "Westbad",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4755866,
+          48.1422463
+        ]
+      },
+      "id": "node/846727538"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/846740604",
+        "description": "Willibaldplatz, Stop Tram 19/N19 Richtung Berg am Laim/St.-Veit-Straße",
+        "name": "Willibaldplatz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4889418,
+          48.1408471
+        ]
+      },
+      "id": "node/846740604"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/846787365",
+        "description": "Agnes-Bernauer-Platz, Stop Tram 19/N19 Richtung Berg am Laim/St.-Veit-Straße",
+        "name": "Agnes-Bernauer-Platz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4966634,
+          48.1397754
+        ]
+      },
+      "id": "node/846787365"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1072765095",
+        "description": "Deutsches Museum, Stop Tram 16/N17 Richtung St. Emmeram/Effnerplatz",
+        "name": "Deutsches Museum",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5862365,
+          48.1318033
+        ]
+      },
+      "id": "node/1072765095"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1099409071",
+        "description": "Ammerseestraße Tram 14/18 Richtung Gondrellplatz",
+        "name": "Ammerseestraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5017663,
+          48.1261206
+        ]
+      },
+      "id": "node/1099409071"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1099427195",
+        "description": "Senftenauerstraße, Stop Tram 18 Richtung St. Emmeram",
+        "name": "Senftenauerstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4973806,
+          48.1255755
+        ]
+      },
+      "id": "node/1099427195"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1100959024",
+        "description": "Agnes-Bernauer-Straße, Stop Tram 19/N19 Richtung St.-Veit-Straße",
+        "name": "Agnes-Bernauer-Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5107023,
+          48.1393904
+        ]
+      },
+      "id": "node/1100959024"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1100959275",
+        "description": "Fürstenrieder Straße, Stop Tram 19/N19 Richtung Pasing",
+        "name": "Fürstenrieder Straße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "ref:IFOPT": "de:09162:1602:2:2",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5035456,
+          48.1397104
+        ]
+      },
+      "id": "node/1100959275"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1100959300",
+        "description": "Fürstenrieder Straße, Stop Tram 19/N19 Richtung St.-Veit-Straße",
+        "name": "Fürstenrieder Straße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:1602:2:1",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5037984,
+          48.1396868
+        ]
+      },
+      "id": "node/1100959300"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1187566611",
+        "description": "Holzapfelstraße, Stop Tram 18/19/N19 Richtung St. Emmeram/St.-Veit-Straße",
+        "name": "Holzapfelstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "ref:IFOPT": "de:09162:67:2:2",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.547633,
+          48.1391532
+        ]
+      },
+      "id": "node/1187566611"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1187566616",
+        "description": "Barthstraße, Stop Tram 18/19/N19 Richtung St. Emmeram/Berg am Laim/St.-Veit-Straße",
+        "name": "Barthstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "ref:IFOPT": "de:09162:64:2:2",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5299431,
+          48.1402943
+        ]
+      },
+      "id": "node/1187566616"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1187566618",
+        "description": "Schrenkstraße, Stop Tram 18/19/N19 Richtung Gondrellplatz/Pasing",
+        "name": "Schrenkstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5411657,
+          48.1396313
+        ]
+      },
+      "id": "node/1187566618"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1187566620",
+        "description": "Am Lokschuppen, Stop Tram 18/19/N19 Richtung St. Emmeram/St.-Veit-Straße",
+        "name": "Am Lokschuppen",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:1206:1:1",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5248339,
+          48.1406639
+        ]
+      },
+      "id": "node/1187566620"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1187566622",
+        "description": "Schrenkstraße, Stop Tram 18/19/N19 Richtung St. Emmeram/Berg am Laim/St.-Veit-Straße",
+        "name": "Schrenkstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5412763,
+          48.1395985
+        ]
+      },
+      "id": "node/1187566622"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1214219362",
+        "description": "Offenbachstraße, Stop Tram 19/N19 Richtung Pasing",
+        "name": "Offenbachstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4657247,
+          48.1461427
+        ]
+      },
+      "id": "node/1214219362"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1214219385",
+        "description": "Offenbachstraße, Stop Tram 19/N19 Richtung Berg am Laim",
+        "name": "Offenbachstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4659512,
+          48.1460856
+        ]
+      },
+      "id": "node/1214219385"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1214219386",
+        "description": "Am Knie, Stop Tram 19/N19 Richtung Berg am Laim",
+        "name": "Am Knie",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4711181,
+          48.1454422
+        ]
+      },
+      "id": "node/1214219386"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1238942813",
+        "name": "Ostbahnhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.603483,
+          48.1287178
+        ]
+      },
+      "id": "node/1238942813"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1239251608",
+        "description": "Hauptbahnhof Süd, Stop Tram 18/19/N19 Richtung St. Emmeram/Berg am Laim/St.-Veit-Straße",
+        "name": "Hauptbahnhof Süd",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5596967,
+          48.1392617
+        ]
+      },
+      "id": "node/1239251608"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1239251627",
+        "description": "Hauptbahnhof Süd, Stop Tram 18/19/N19 Richtung Gondrellplatz/Pasing",
+        "name": "Hauptbahnhof Süd",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:5000:2:1",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5590982,
+          48.139273
+        ]
+      },
+      "id": "node/1239251627"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1239251640",
+        "description": "Hermann-Lingg-Straße, Stop Tram 18/19/N19 Richtung Gondrellplatz/Pasing",
+        "name": "Hermann-Lingg-Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:55:1:1",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5520815,
+          48.1390614
+        ]
+      },
+      "id": "node/1239251640"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1239251669",
+        "description": "Hermann-Lingg-Straße, Stop Tram 18/19/N19 Richtung St. Emmeram/Berg am Laim/St.-Veit-Straße",
+        "name": "Hermann-Lingg-Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "ref:IFOPT": "de:09162:55:2:2",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5513014,
+          48.1390108
+        ]
+      },
+      "id": "node/1239251669"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1239251699",
+        "description": "Holzkirchner Bahnhof, Stop Tram 18/19/N19 Richtung Gondrellplatz/Pasing",
+        "name": "Holzkirchner Bahnhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "ref:IFOPT": "de:09162:90:2:2",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5547007,
+          48.1391477
+        ]
+      },
+      "id": "node/1239251699"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1239251713",
+        "description": "Holzkirchner Bahnhof, Stop Tram 18/19/N19 RichtungSchwanseestraße/Berg am Laim/St.-Veit-Straße",
+        "name": "Holzkirchner Bahnhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:90:1:1",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5556708,
+          48.1391533
+        ]
+      },
+      "id": "node/1239251713"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1239632779",
+        "description": "Am Lokschuppen, Stop Tram 18/19/N19 Richtung Gondrellplatz/Pasing",
+        "name": "Am Lokschuppen",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "ref:IFOPT": "de:09162:1206:2:2",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5236005,
+          48.1407856
+        ]
+      },
+      "id": "node/1239632779"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1239748181",
+        "description": "Lohensteinstraße, Stop Tram 19/N19 Richtung Pasing",
+        "name": "Lohensteinstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4809979,
+          48.1417089
+        ]
+      },
+      "id": "node/1239748181"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1413262577",
+        "description": "Deutsches Museum, Stop Tram 16/N17 Richtung Romanplatz/Amalienburgstraße",
+        "name": "Deutsches Museum",
+        "name:de": "Deutsches Museum",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5860655,
+          48.1318804
+        ]
+      },
+      "id": "node/1413262577"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1475056046",
+        "description": "Eduard-Schmid-Straße, Stop Tram 17/N27 Richtung Schwanseestraße/Großhesseloher Brücke",
+        "name": "Eduard-Schmid-Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5784369,
+          48.1262115
+        ]
+      },
+      "id": "node/1475056046"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1475057939",
+        "description": "Ostfriedhof, Stop Tram 17 Richtung Schwanseestraße",
+        "name": "Ostfriedhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5842249,
+          48.1188239
+        ]
+      },
+      "id": "node/1475057939"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1493315933",
+        "bus": "yes",
+        "description": "Silberhornstraße, X30/Tram 15/25/N27 Ri. Ostbahnhof/Max-Weber-Platz/Berg am Laim Bf/Petuelring",
+        "name": "Silberhornstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "3",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5799307,
+          48.1155793
+        ]
+      },
+      "id": "node/1493315933"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1493439816",
+        "description": "Klinikum Harlaching, Stop Tram 25/N27 Richtung Max-Weber-Platz/Petuelring",
+        "name": "Klinikum Harlaching",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5548218,
+          48.086681
+        ]
+      },
+      "id": "node/1493439816"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1525294490",
+        "description": "Hauptbahnhof Nord, Stop Tram 16/17/N16 Richtung St. Emmeram/Schwanseestraße/Effnerplatz",
+        "name": "Hauptbahnhof Nord",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5599858,
+          48.141313
+        ]
+      },
+      "id": "node/1525294490"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1540439854",
+        "description": "Cosimabad, Stop Tram 16/17 Richtung St. Emmeram",
+        "name": "Cosimabad",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "5",
+        "ref:IFOPT": "de:09162:653:2:5",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6288982,
+          48.1535115
+        ]
+      },
+      "id": "node/1540439854"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1540439856",
+        "description": "Cosimabad, Stop Tram 16/17 Richtung Romanplatz/Max-Weber-Platz (Johannisplatz)",
+        "name": "Cosimabad",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "4",
+        "ref:IFOPT": "de:09162:653:2:4",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6284774,
+          48.1535688
+        ]
+      },
+      "id": "node/1540439856"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1562831785",
+        "description": "Kurfürstenplatz, Stop Tram 12 Richtung Romanplatz",
+        "name": "Kurfürstenplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5738628,
+          48.1604897
+        ]
+      },
+      "id": "node/1562831785"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1576005920",
+        "description": "Haltepunkt Tram 19/N19 Richtung Pasing Bahnhof",
+        "name": "Rathaus Pasing",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4618989,
+          48.1466733
+        ]
+      },
+      "id": "node/1576005920"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1649452448",
+        "description": "Agnes-Bernauer-Platz, Stop Tram 19/N19 Richtung Pasing",
+        "name": "Agnes-Bernauer-Platz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4954253,
+          48.139933
+        ]
+      },
+      "id": "node/1649452448"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1649458570",
+        "description": "Willibaldplatz, Stop Tram 19/N19 Richtung Pasing; ehm. Endstation Tram 29 von Hochschule München",
+        "name": "Willibaldplatz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4887646,
+          48.1409062
+        ]
+      },
+      "id": "node/1649458570"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1670275570",
+        "bus": "yes",
+        "description": "Ostfriedhof, Stop Tram 15/25 Richtung Max-Weber-Platz, Stop Bus 68/X30/N45 Richtung Hauptbahnhof/Arabellapark/Waldperlach (Süd)",
+        "mvv:zone": "M",
+        "name": "Ostfriedhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5839652,
+          48.1194042
+        ]
+      },
+      "id": "node/1670275570"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1670856527",
+        "description": "Romanplatz, Stop Tram 12 Richtung Scheidplatz",
+        "name": "Romanplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.512539,
+          48.15568
+        ]
+      },
+      "id": "node/1670856527"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1672730688",
+        "description": "Karolinenplatz, Stop Tram 27/28/N27 Richtung Sendlinger Tor",
+        "name": "Karolinenplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5694929,
+          48.1452366
+        ]
+      },
+      "id": "node/1672730688"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1672730695",
+        "description": "Kurfürstenplatz, Stop Tram 27/28/N27 Richtung Sendlinger Tor",
+        "name": "Kurfürstenplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5749213,
+          48.1599583
+        ]
+      },
+      "id": "node/1672730695"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1679739110",
+        "description": "Eduard-Schmid-Straße, Stop Tram 17/N27 Richtung Amalienburgstraße/Petuelring",
+        "name": "Eduard-Schmid-Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5783978,
+          48.1262798
+        ]
+      },
+      "id": "node/1679739110"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1679739111",
+        "description": "Ostfriedhof, Stop Tram 17/N27 Richtung Amalienburgstraße/Petuelring",
+        "name": "Ostfriedhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5825765,
+          48.119493
+        ]
+      },
+      "id": "node/1679739111"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1679831843",
+        "description": "Karolinenplatz, Stop Tram 27/28/N27 Richtung Kurfürstenplatz",
+        "name": "Karolinenplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5697072,
+          48.1454897
+        ]
+      },
+      "id": "node/1679831843"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1680304960",
+        "departures_board": "timetable",
+        "description": "Isartor, Stop Tram 16/N17 Richtung Romanplatz/Amalienburgstraße",
+        "name": "Isartor",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "network:wikipedia": "de:Münchner Verkehrs- und Tarifverbund",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Isartor, München",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5831308,
+          48.1335317
+        ]
+      },
+      "id": "node/1680304960"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1688742786",
+        "description": "Agnes-Bernauer-Straße, Stop Tram 19/N19 Richtung Pasing",
+        "name": "Agnes-Bernauer-Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5115599,
+          48.1392903
+        ]
+      },
+      "id": "node/1688742786"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1689006765",
+        "description": "Reichenbachplatz, Stop Tram 16/N17 Richtung St. Emmeram/Effnerplatz",
+        "name": "Reichenbachplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5767382,
+          48.1332955
+        ]
+      },
+      "id": "node/1689006765"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1689006779",
+        "description": "Reichenbachplatz, Stop Tram 16/N17 Richtung Romanplatz/Amalienburgstraße",
+        "name": "Reichenbachplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5765639,
+          48.1332877
+        ]
+      },
+      "id": "node/1689006779"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1689058977",
+        "description": "Isartor, Stop Tram 16/18 Ri. Romanplatz/Gondrellplatz",
+        "name": "Isartor",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Isartor, München",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5831954,
+          48.1340364
+        ]
+      },
+      "id": "node/1689058977"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1689059012",
+        "description": "Isartor, Stop Tram 16 Richtung St. Emmeram",
+        "name": "Isartor",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Isartor, München",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.583499,
+          48.1340745
+        ]
+      },
+      "id": "node/1689059012"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1689112790",
+        "description": "Lehel, Stop Tram 16/18 Ri. Romanplatz/Gondrellplatz",
+        "name": "Lehel",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "ref:IFOPT": "de:09162:590:2:2",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.588581,
+          48.1395932
+        ]
+      },
+      "id": "node/1689112790"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1689112793",
+        "description": "Lehel, Stop Tram 16 Richtung St. Emmeram",
+        "name": "Lehel",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:590:1:1",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5886227,
+          48.1395938
+        ]
+      },
+      "id": "node/1689112793"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1690677421",
+        "description": "Ammerseestraße, Stop Tram 14 Richtung Pasing Bf./ Tram 18 Richtung St. Emmeram",
+        "name": "Ammerseestraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5021174,
+          48.126101
+        ]
+      },
+      "id": "node/1690677421"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1690677459",
+        "description": "Senftenauerstraße, Stop Tram 18 Richtung Gondrellplatz",
+        "name": "Senftenauerstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4983346,
+          48.1257875
+        ]
+      },
+      "id": "node/1690677459"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1692237415",
+        "description": "Hauptbahnhof Nord, Stop Tram 20/21/22/N20 Richtung Karlsplatz (Stachus)",
+        "name": "Hauptbahnhof Nord",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Hauptbahnhof Nord, München",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5607259,
+          48.141377
+        ]
+      },
+      "id": "node/1692237415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1692237417",
+        "description": "Hauptbahnhof Nord, Stop Tram 20/21/22/N20 Richtung Moosach Bahnhof/Westfriedhof/Hochschule München",
+        "name": "Hauptbahnhof Nord",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Hauptbahnhof Nord, München",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5603545,
+          48.1422771
+        ]
+      },
+      "id": "node/1692237417"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1698244876",
+        "description": "Nordbad, Stop Tram 12 Richtung Romanplatz",
+        "name": "Nordbad",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:34:1:1",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5624685,
+          48.1610221
+        ]
+      },
+      "id": "node/1698244876"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1698244900",
+        "description": "Romanplatz, Stop Tram 12 (Endhaltestelle)",
+        "name": "Romanplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5121072,
+          48.1556964
+        ]
+      },
+      "id": "node/1698244900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1701728499",
+        "name": "Herkomerplatz",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6087915,
+          48.1508579
+        ]
+      },
+      "id": "node/1701728499"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1703279849",
+        "description": "Parzivalplatz, Stop Tram 23 Richtung Schwabing Nord",
+        "name": "Parzivalplatz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5859311,
+          48.1719132
+        ]
+      },
+      "id": "node/1703279849"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1703279850",
+        "description": "Potsdamer Straße, Stop Tram 23 Richtung Schwabing Nord",
+        "name": "Potsdamer Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5862422,
+          48.1678143
+        ]
+      },
+      "id": "node/1703279850"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1896358677",
+        "name": "Sendlinger Tor",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5662189,
+          48.133686
+        ]
+      },
+      "id": "node/1896358677"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2574527123",
+        "description": "Pasing Bahnhof, Stop Tram 19/N19 Richtung St.-Veit-Straße",
+        "name": "Pasing Bahnhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "route_ref": "19;N19",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4611871,
+          48.1487927
+        ]
+      },
+      "id": "node/2574527123"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2577417450",
+        "description": "Am Knie, Stop Tram 19/N19 Richtung Pasing",
+        "name": "Am Knie",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4709595,
+          48.1454711
+        ]
+      },
+      "id": "node/2577417450"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2610201717",
+        "description": "Lohensteinstraße, Stop Tram 19/N19 Richtung Berg am Laim/St.-Veit-Straße",
+        "name": "Lohensteinstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4821809,
+          48.1416012
+        ]
+      },
+      "id": "node/2610201717"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3033385191",
+        "name": "Vogelweideplatz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:612",
+        "start_date": "2016-12-11",
+        "tactile_paving": "yes",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6200912,
+          48.1372319
+        ]
+      },
+      "id": "node/3033385191"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3033385195",
+        "name": "Vogelweideplatz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:612",
+        "start_date": "2016-12-11",
+        "tactile_paving": "yes",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6204206,
+          48.1371319
+        ]
+      },
+      "id": "node/3033385195"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3033385213",
+        "name": "Riedenburger Straße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:646",
+        "start_date": "2016-12-11",
+        "tactile_paving": "yes",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6241477,
+          48.1357837
+        ]
+      },
+      "id": "node/3033385213"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3127932806",
+        "name": "Olympiapark Süd",
+        "note": "Bedarfshaltestelle",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5524599,
+          48.1628845
+        ]
+      },
+      "id": "node/3127932806"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3133627249",
+        "name": "Berg am Laim Bahnhof",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:910",
+        "start_date": "2016-12-11",
+        "tactile_paving": "yes",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6341184,
+          48.1360179
+        ]
+      },
+      "id": "node/3133627249"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3133627250",
+        "name": "Berg am Laim Bahnhof",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:910",
+        "start_date": "2016-12-11",
+        "tactile_paving": "yes",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6341169,
+          48.1360676
+        ]
+      },
+      "id": "node/3133627250"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3142725730",
+        "name": "Hohenzollernplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.568122,
+          48.161162
+        ]
+      },
+      "id": "node/3142725730"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3144391630",
+        "name": "Infanteriestraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5538319,
+          48.1614439
+        ]
+      },
+      "id": "node/3144391630"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3144391829",
+        "name": "Fasaneriestraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5435315,
+          48.1573477
+        ]
+      },
+      "id": "node/3144391829"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3167499661",
+        "name": "Am Münchner Tor",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5882982,
+          48.1761297
+        ]
+      },
+      "id": "node/3167499661"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3167499761",
+        "name": "Anni-Albers-Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.589212,
+          48.1797698
+        ]
+      },
+      "id": "node/3167499761"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3167499781",
+        "name": "Schwabing Nord",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5912199,
+          48.1867564
+        ]
+      },
+      "id": "node/3167499781"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3167499861",
+        "name": "Domagkstraße",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.590265,
+          48.1837966
+        ]
+      },
+      "id": "node/3167499861"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3178723061",
+        "name": "Kölner Platz",
+        "note": "einzelne Ausrückfahrten der Tramlinie 23 bedienen die Haltestelle",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5775417,
+          48.1701006
+        ]
+      },
+      "id": "node/3178723061"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3178723161",
+        "name": "Kölner Platz",
+        "note": "einzelne Ausrückfahrten der Tramlinie 23 bedienen die Haltestelle",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5772266,
+          48.1701157
+        ]
+      },
+      "id": "node/3178723161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186212279",
+        "description": "München, Grillparzerstraße",
+        "mvv:zone": "M",
+        "name": "Grillparzerstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:23:1:1",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.610338,
+          48.1364908
+        ]
+      },
+      "id": "node/3186212279"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186212589",
+        "name": "Haidenauplatz",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6097535,
+          48.1321551
+        ]
+      },
+      "id": "node/3186212589"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186212884",
+        "description": "Einsteinstraße, Tram 25 Berg am Laim Bf.",
+        "name": "Einsteinstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.614345,
+          48.1368196
+        ]
+      },
+      "id": "node/3186212884"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186212972",
+        "description": "München, Grillparzerstraße",
+        "mvv:zone": "M",
+        "name": "Grillparzerstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "ref:IFOPT": "de:09162:23:2:2",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6081318,
+          48.1360626
+        ]
+      },
+      "id": "node/3186212972"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186219273",
+        "description": "Einsteinstraße, Tram 25 Grünwald",
+        "name": "Einsteinstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6140127,
+          48.1368257
+        ]
+      },
+      "id": "node/3186219273"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186228761",
+        "description": "München, Grillparzerstraße",
+        "name": "Grillparzerstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "4",
+        "ref:IFOPT": "de:09162:23:4:4",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6097737,
+          48.1353372
+        ]
+      },
+      "id": "node/3186228761"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186228762",
+        "description": "München, Grillparzerstraße",
+        "name": "Grillparzerstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "3",
+        "ref:IFOPT": "de:09162:23:3:3",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6094278,
+          48.135808
+        ]
+      },
+      "id": "node/3186228762"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186232269",
+        "name": "Baumkirchner Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6299373,
+          48.1284573
+        ]
+      },
+      "id": "node/3186232269"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186232362",
+        "name": "Kreillerstraße",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6445754,
+          48.1256196
+        ]
+      },
+      "id": "node/3186232362"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186242462",
+        "name": "Mutschellestraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6382483,
+          48.1266719
+        ]
+      },
+      "id": "node/3186242462"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186264761",
+        "name": "Ampfingstraße",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes",
+        "wheelchair:description": "Trambahnhaltestelle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6157153,
+          48.1309613
+        ]
+      },
+      "id": "node/3186264761"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186265563",
+        "name": "Schlüsselbergstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6228554,
+          48.1297415
+        ]
+      },
+      "id": "node/3186265563"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3186266063",
+        "name": "St.-Veit-Straße",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "toilets:wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6423531,
+          48.1220651
+        ]
+      },
+      "id": "node/3186266063"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3191845064",
+        "name": "Karlsplatz (Stachus)",
+        "public_transport": "station",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5651884,
+          48.1384925
+        ]
+      },
+      "id": "node/3191845064"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3191845065",
+        "name": "Karlsplatz (Stachus) Nord",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5646696,
+          48.1398659
+        ]
+      },
+      "id": "node/3191845065"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3194086682",
+        "name": "Lenbachplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5685066,
+          48.140884
+        ]
+      },
+      "id": "node/3194086682"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3194086683",
+        "air_conditioning": "no",
+        "name": "Maxmonument",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5882182,
+          48.137529
+        ]
+      },
+      "id": "node/3194086683"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3194144161",
+        "name": "Kammerspiele",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5830383,
+          48.138532
+        ]
+      },
+      "id": "node/3194144161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3194144279",
+        "name": "Marienplatz (Theatinerstraße)",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5753226,
+          48.1394719
+        ]
+      },
+      "id": "node/3194144279"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195824961",
+        "name": "Max-Weber-Platz (Johannisplatz)",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:581",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5980792,
+          48.1344071
+        ]
+      },
+      "id": "node/3195824961"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195825061",
+        "name": "Max-Weber-Platz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes",
+        "wikidata": "Q1912130"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5978963,
+          48.1356629
+        ]
+      },
+      "id": "node/3195825061"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195825161",
+        "name": "Maximilianeum",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5958794,
+          48.1360683
+        ]
+      },
+      "id": "node/3195825161"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195825261",
+        "name": "Ostbahnhof",
+        "public_transport": "station",
+        "railway": "tram_stop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.603392,
+          48.1287129
+        ]
+      },
+      "id": "node/3195825261"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195825666",
+        "name": "Wörthstraße",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:88",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5975137,
+          48.1318438
+        ]
+      },
+      "id": "node/3195825666"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195897262",
+        "name": "Am Gasteig",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "toilets:wheelchair": "no",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5916191,
+          48.1328468
+        ]
+      },
+      "id": "node/3195897262"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195897285",
+        "name": "Wiener Platz",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5957853,
+          48.1340802
+        ]
+      },
+      "id": "node/3195897285"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195900761",
+        "name": "Mariannenplatz",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5867523,
+          48.1352243
+        ]
+      },
+      "id": "node/3195900761"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195931768",
+        "name": "Giesing Bahnhof",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5947918,
+          48.1104929
+        ]
+      },
+      "id": "node/3195931768"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195931969",
+        "name": "Regerplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:111",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5880251,
+          48.1243522
+        ]
+      },
+      "id": "node/3195931969"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195931970",
+        "name": "Werinherstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5924629,
+          48.114947
+        ]
+      },
+      "id": "node/3195931970"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195932368",
+        "name": "Chiemgaustraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.596324,
+          48.1067074
+        ]
+      },
+      "id": "node/3195932368"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195933365",
+        "name": "Rosenheimer Platz",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:4",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5940891,
+          48.1288881
+        ]
+      },
+      "id": "node/3195933365"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195960861",
+        "name": "Eduard-Schmid-Straße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5784124,
+          48.126248
+        ]
+      },
+      "id": "node/3195960861"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195960961",
+        "name": "Fraunhoferstraße",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5755105,
+          48.1283939
+        ]
+      },
+      "id": "node/3195960961"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195960962",
+        "name": "Mariahilfplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5813444,
+          48.1240391
+        ]
+      },
+      "id": "node/3195960962"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3195961062",
+        "name": "Sankt-Martins-Platz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5883703,
+          48.1172186
+        ]
+      },
+      "id": "node/3195961062"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3196067914",
+        "name": "Tegernseer Landstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:1115",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5763453,
+          48.1122193
+        ]
+      },
+      "id": "node/3196067914"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3196072868",
+        "name": "Kurzstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:1117",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5698618,
+          48.1046232
+        ]
+      },
+      "id": "node/3196072868"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3196103361",
+        "name": "Authariplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:1121",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5625617,
+          48.0920073
+        ]
+      },
+      "id": "node/3196103361"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3196103964",
+        "name": "Wettersteinplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:1190",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5748053,
+          48.1092896
+        ]
+      },
+      "id": "node/3196103964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3196104262",
+        "name": "Südtiroler Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:1118",
+        "tram": "yes",
+        "wikidata": "Q104781454",
+        "wikimedia_commons": "Category:Südtiroler Straße (tram stop, Munich)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5666238,
+          48.1007252
+        ]
+      },
+      "id": "node/3196104262"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3196104363",
+        "name": "Theodolindenplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:1122",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5569639,
+          48.0903358
+        ]
+      },
+      "id": "node/3196104363"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3196104364",
+        "name": "Tiroler Platz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:1119",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5636751,
+          48.096202
+        ]
+      },
+      "id": "node/3196104364"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960266",
+        "name": "Borstei",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5332322,
+          48.1695716
+        ]
+      },
+      "id": "node/3207960266"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960361",
+        "name": "Amalienburgstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4942554,
+          48.1655483
+        ]
+      },
+      "id": "node/3207960361"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960363",
+        "name": "Arabellapark/Klinikum Bogenhausen",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6237476,
+          48.1537403
+        ]
+      },
+      "id": "node/3207960363"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960364",
+        "name": "Arabellastraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Arabellastraße, München",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6186921,
+          48.1535308
+        ]
+      },
+      "id": "node/3207960364"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960366",
+        "name": "Botanischer Garten",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5026396,
+          48.1644594
+        ]
+      },
+      "id": "node/3207960366"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960367",
+        "name": "Deroystraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5454386,
+          48.1442662
+        ]
+      },
+      "id": "node/3207960367"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960369",
+        "name": "Elisabethplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5749917,
+          48.157642
+        ]
+      },
+      "id": "node/3207960369"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960372",
+        "name": "Kurfürstenplatz",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5750264,
+          48.1602659
+        ]
+      },
+      "id": "node/3207960372"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960561",
+        "name": "Briefzentrum",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.524458,
+          48.1490359
+        ]
+      },
+      "id": "node/3207960561"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960564",
+        "name": "Neuhausen",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5315241,
+          48.1563131
+        ]
+      },
+      "id": "node/3207960564"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960565",
+        "name": "Nordbad",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5629632,
+          48.1609393
+        ]
+      },
+      "id": "node/3207960565"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960566",
+        "name": "Olympiapark West",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5373145,
+          48.1664998
+        ]
+      },
+      "id": "node/3207960566"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960568",
+        "name": "Pelkovenstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5108675,
+          48.1810674
+        ]
+      },
+      "id": "node/3207960568"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960570",
+        "name": "Pinakotheken",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5719407,
+          48.1489622
+        ]
+      },
+      "id": "node/3207960570"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960571",
+        "name": "Donnersbergerstraße",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5358954,
+          48.1462693
+        ]
+      },
+      "id": "node/3207960571"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960572",
+        "description": "Hochschule München",
+        "name": "Hochschule München",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "1",
+        "ref:IFOPT": "de:09162:32:1:1",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5533108,
+          48.1553377
+        ]
+      },
+      "id": "node/3207960572"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960577",
+        "name": "Sternwartstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6033667,
+          48.1461764
+        ]
+      },
+      "id": "node/3207960577"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960661",
+        "name": "Bundesfinanzhof",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6055569,
+          48.1483021
+        ]
+      },
+      "id": "node/3207960661"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960664",
+        "name": "Fachnerstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5169604,
+          48.1298329
+        ]
+      },
+      "id": "node/3207960664"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960665",
+        "name": "Heideckstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5422301,
+          48.1628806
+        ]
+      },
+      "id": "node/3207960665"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960668",
+        "name": "Mauerkircherstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6007889,
+          48.1488365
+        ]
+      },
+      "id": "node/3207960668"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960671",
+        "name": "Renatastraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5265784,
+          48.1566188
+        ]
+      },
+      "id": "node/3207960671"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960672",
+        "name": "Senftenauerstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4978237,
+          48.1256804
+        ]
+      },
+      "id": "node/3207960672"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960673",
+        "name": "Stiglmaierplatz",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5587513,
+          48.1470973
+        ]
+      },
+      "id": "node/3207960673"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960861",
+        "name": "Burghausener Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "toilets:wheelchair": "no",
+        "tram": "yes",
+        "wheelchair": "yes",
+        "wheelchair:description": "schnaler Bahnsteig ohne Geländer zur Straße;Rampen der Straßenbahn nicht gut für Elektrorollstühle geeignet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5296977,
+          48.147236
+        ]
+      },
+      "id": "node/3207960861"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960862",
+        "name": "Gartenstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5649186,
+          48.1721519
+        ]
+      },
+      "id": "node/3207960862"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960863",
+        "mvv:zone": "M",
+        "name": "Hanauer Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5277366,
+          48.172819
+        ]
+      },
+      "id": "node/3207960863"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960864",
+        "name": "Hans-Thonauer-Straße",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5171964,
+          48.1348339
+        ]
+      },
+      "id": "node/3207960864"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960865",
+        "name": "Herzogstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5641945,
+          48.1635079
+        ]
+      },
+      "id": "node/3207960865"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960866",
+        "name": "Hopfenstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5545055,
+          48.142333
+        ]
+      },
+      "id": "node/3207960866"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960867",
+        "name": "Hubertusstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.519919,
+          48.1559519
+        ]
+      },
+      "id": "node/3207960867"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960868",
+        "name": "Hugo-Troendle-Straße",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5147671,
+          48.1793199
+        ]
+      },
+      "id": "node/3207960868"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960869",
+        "name": "Karl-Theodor-Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5740288,
+          48.166827
+        ]
+      },
+      "id": "node/3207960869"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960962",
+        "name": "Friedensengel/Villa Stuck",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6000956,
+          48.1407055
+        ]
+      },
+      "id": "node/3207960962"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960964",
+        "name": "Hackerbrücke",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5482822,
+          48.1436616
+        ]
+      },
+      "id": "node/3207960964"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960965",
+        "name": "Holbeinstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited",
+        "wikidata": "Q45147087"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6013187,
+          48.1431928
+        ]
+      },
+      "id": "node/3207960965"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960968",
+        "name": "Karlstraße",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5596475,
+          48.1447868
+        ]
+      },
+      "id": "node/3207960968"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960970",
+        "name": "Marsstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5419163,
+          48.1450299
+        ]
+      },
+      "id": "node/3207960970"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960971",
+        "name": "Nationalmuseum/Haus der Kunst",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5884737,
+          48.1430882
+        ]
+      },
+      "id": "node/3207960971"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960973",
+        "name": "Paradiesstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5929773,
+          48.1463456
+        ]
+      },
+      "id": "node/3207960973"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960980",
+        "name": "Schloss Nymphenburg",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5114722,
+          48.158532
+        ]
+      },
+      "id": "node/3207960980"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960982",
+        "name": "Volkartstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5326686,
+          48.15512
+        ]
+      },
+      "id": "node/3207960982"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960984",
+        "name": "Westfriedhof",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5287077,
+          48.1697134
+        ]
+      },
+      "id": "node/3207960984"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207960986",
+        "name": "Wintrichring",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5214766,
+          48.1760543
+        ]
+      },
+      "id": "node/3207960986"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207961661",
+        "name": "Kriemhildenstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5153361,
+          48.1522235
+        ]
+      },
+      "id": "node/3207961661"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207961663",
+        "name": "Maria-Ward-Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5060506,
+          48.1640487
+        ]
+      },
+      "id": "node/3207961663"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207961961",
+        "name": "Nordendstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.575418,
+          48.1548207
+        ]
+      },
+      "id": "node/3207961961"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207962364",
+        "name": "Tivolistraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5962288,
+          48.149838
+        ]
+      },
+      "id": "node/3207962364"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207962561",
+        "name": "Siglstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5141677,
+          48.1349381
+        ]
+      },
+      "id": "node/3207962561"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207962562",
+        "name": "Stegener Weg",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5082825,
+          48.1258629
+        ]
+      },
+      "id": "node/3207962562"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3207962563",
+        "name": "Säulingstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5119803,
+          48.1274132
+        ]
+      },
+      "id": "node/3207962563"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3252495561",
+        "name": "Effnerplatz",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6131209,
+          48.1520386
+        ]
+      },
+      "id": "node/3252495561"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3685371166",
+        "description": "Moosach",
+        "name": "Moosach",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5073504,
+          48.1803844
+        ]
+      },
+      "id": "node/3685371166"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3763631422",
+        "name": "Albrechtstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5404065,
+          48.155647
+        ]
+      },
+      "id": "node/3763631422"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3773439412",
+        "name": "Nationaltheater",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "toilets:wheelchair": "no",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5787723,
+          48.1393491
+        ]
+      },
+      "id": "node/3773439412"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3792851208",
+        "name": "Westendstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5220624,
+          48.1345074
+        ]
+      },
+      "id": "node/3792851208"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3796695311",
+        "description": "Hauptbahnhof, Stop Tram 20/21/22 Richtung Moosach Bahnhof/Westfriedhof",
+        "name": "Hauptbahnhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.561126,
+          48.1401869
+        ]
+      },
+      "id": "node/3796695311"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3831996962",
+        "description": "Tram 14 Richtung Gondrellplatz und Ersatzhaltepunkt für Tram, wenn Nachbargleis belegt ist",
+        "name": "Pasing Bahnhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "2",
+        "route_ref": "14",
+        "tram": "yes",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.461129,
+          48.148749
+        ]
+      },
+      "id": "node/3831996962"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3836574974",
+        "name": "Riedenburger Straße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:646",
+        "start_date": "2016-12-11",
+        "tactile_paving": "yes",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6237948,
+          48.1359125
+        ]
+      },
+      "id": "node/3836574974"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/3871729670",
+        "name": "Barbarastraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5574377,
+          48.1614335
+        ]
+      },
+      "id": "node/3871729670"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4088931863",
+        "name": "Sandstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5581056,
+          48.1505979
+        ]
+      },
+      "id": "node/4088931863"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4325913381",
+        "description": "Hauptbahnhof, Stop Tram 16/17/19/N16/N19 Richtung St. Emmeram/Schwanseestraße/Pasing/Effnerplatz",
+        "name": "Hauptbahnhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5610248,
+          48.1398042
+        ]
+      },
+      "id": "node/4325913381"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4576034798",
+        "description": "Tram Stop E7/19/25 Ri. MVG-Museum/Max-Weber-Platz",
+        "name": "Max-Weber-Platz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "7",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6001004,
+          48.135629
+        ]
+      },
+      "id": "node/4576034798"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4576060647",
+        "name": "Flurstraße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6050534,
+          48.1355944
+        ]
+      },
+      "id": "node/4576060647"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4576060648",
+        "name": "Flurstraße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.604576,
+          48.1356477
+        ]
+      },
+      "id": "node/4576060648"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/4882022741",
+        "description": "St. Emmeram, Steig Tram 16/17 (Ausstieg)",
+        "name": "St. Emmeram",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "route_ref": "16;17;37",
+        "terminus": "yes",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6314168,
+          48.1765087
+        ]
+      },
+      "id": "node/4882022741"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5181887610",
+        "name": "Schwabinger Tor",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5864402,
+          48.1727185
+        ]
+      },
+      "id": "node/5181887610"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/5310213450",
+        "name": "Stadtwerke München",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5307238,
+          48.171143
+        ]
+      },
+      "id": "node/5310213450"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6875392407",
+        "name": "Carl-Amery-Platz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5851921,
+          48.1209885
+        ]
+      },
+      "id": "node/6875392407"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6875392408",
+        "name": "Carl-Amery-Platz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5856768,
+          48.1214453
+        ]
+      },
+      "id": "node/6875392408"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6980296213",
+        "name": "Ottostraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5677935,
+          48.1423528
+        ]
+      },
+      "id": "node/6980296213"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7515443526",
+        "name": "Schlösselgarten",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6289962,
+          48.1587361
+        ]
+      },
+      "id": "node/7515443526"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7515455785",
+        "name": "Prinz-Eugen-Park",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6292012,
+          48.1626159
+        ]
+      },
+      "id": "node/7515455785"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7526599697",
+        "name": "Taimerhofstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Taimerhofstraße",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6307298,
+          48.1667107
+        ]
+      },
+      "id": "node/7526599697"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7526607128",
+        "name": "Regina-Ullmann-Straße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Regina-Ullmann-Straße",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.635135,
+          48.1699042
+        ]
+      },
+      "id": "node/7526607128"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7526609563",
+        "name": "Fritz-Meyer-Weg",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref_name": "Fritz-Meyer-Weg",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6366534,
+          48.1725495
+        ]
+      },
+      "id": "node/7526609563"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7556361794",
+        "name": "Fürstenrieder Straße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5031191,
+          48.1393937
+        ]
+      },
+      "id": "node/7556361794"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7556361795",
+        "name": "Fürstenrieder Straße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5030761,
+          48.1393606
+        ]
+      },
+      "id": "node/7556361795"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7556361796",
+        "name": "Laimer Platz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5029996,
+          48.1358532
+        ]
+      },
+      "id": "node/7556361796"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7556361797",
+        "name": "Laimer Platz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5029191,
+          48.1349639
+        ]
+      },
+      "id": "node/7556361797"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7556361798",
+        "name": "Aindorferstraße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5028678,
+          48.1314725
+        ]
+      },
+      "id": "node/7556361798"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7702887382",
+        "name": "Nordbad",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5634597,
+          48.1609531
+        ]
+      },
+      "id": "node/7702887382"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/7703050785",
+        "mvv:zone": "M",
+        "name": "Petuelring",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5663607,
+          48.1750697
+        ]
+      },
+      "id": "node/7703050785"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9331589410",
+        "description": "Hauptbahnhof, Gleis 3, Stop Tram 20/N20 Richtung /Moosach Bahnhof",
+        "name": "Hauptbahnhof",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5612095,
+          48.1399762
+        ]
+      },
+      "id": "node/9331589410"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9409856289",
+        "bench": "yes",
+        "bin": "no",
+        "name": "MVG Museum",
+        "public_transport": "platform",
+        "railway": "tram_stop",
+        "ref:IFOPT": "de:09162:8019:2:2",
+        "shelter": "yes",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6025054,
+          48.1033391
+        ]
+      },
+      "id": "node/9409856289"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10294854775",
+        "name": "Ammerseestraße",
+        "note": "Bis zur Eröffnung des Teilstücks der Westtangente Richtung Waldfriedhof ist das Zentrum der Haltestelle für beide Linien hier",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5021093,
+          48.1261109
+        ]
+      },
+      "id": "node/10294854775"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10806855675",
+        "name": "Clemensstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5745629,
+          48.1634675
+        ]
+      },
+      "id": "node/10806855675"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10814197530",
+        "name": "Schellingstraße",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5732881,
+          48.1510377
+        ]
+      },
+      "id": "node/10814197530"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10814197531",
+        "name": "Ackermannstraße",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5649257,
+          48.1678919
+        ]
+      },
+      "id": "node/10814197531"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10814197532",
+        "name": "Leonrodplatz",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5470253,
+          48.159792
+        ]
+      },
+      "id": "node/10814197532"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10814197533",
+        "name": "Rotkreuzplatz",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.534039,
+          48.1531547
+        ]
+      },
+      "id": "node/10814197533"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11254634064",
+        "description": "Haltepunkt Tram 14 Richtung Gondrellplatz und 19/N19 Richtung Berg am Laim/St.-Veit-Str.",
+        "name": "Rathaus Pasing",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "network:wikipedia": "de:Münchner Verkehrs- und Tarifverbund",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4604362,
+          48.1466248
+        ]
+      },
+      "id": "node/11254634064"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12473425440",
+        "description": "Scheidplatz, Stop Tram 12 Richtung Romanplatz",
+        "mvv:zone": "M",
+        "name": "Scheidplatz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "8",
+        "tactile_paving": "yes",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5740103,
+          48.1702644
+        ]
+      },
+      "id": "node/12473425440"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12473425446",
+        "description": "Scheidplatz, Stop Tram 12 Richtung Schwabing Nord",
+        "mvv:zone": "M",
+        "name": "Scheidplatz",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "ref": "7",
+        "tactile_paving": "no",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5743856,
+          48.1701985
+        ]
+      },
+      "id": "node/12473425446"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13151164427",
+        "name": "Müllerstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5710482,
+          48.1311208
+        ]
+      },
+      "id": "node/13151164427"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13151164428",
+        "name": "Müllerstraße",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.572164,
+          48.1316983
+        ]
+      },
+      "id": "node/13151164428"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13346906123",
+        "name": "Cosimabad",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6288187,
+          48.153532
+        ]
+      },
+      "id": "node/13346906123"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13478132740",
+        "name": "Romanplatz",
+        "public_transport": "station",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5113733,
+          48.155014
+        ]
+      },
+      "id": "node/13478132740"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13603196368",
+        "name": "Aindorferstraße",
+        "network": "Münchner Verkehrs- und Tarifverbund",
+        "network:guid": "DE-BY-MVV",
+        "network:short": "MVV",
+        "network:wikidata": "Q259000",
+        "operator": "Münchner Verkehrsgesellschaft",
+        "operator:short": "MVG",
+        "operator:wikidata": "Q456402",
+        "public_transport": "stop_position",
+        "railway": "tram_stop",
+        "tram": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5028185,
+          48.13055
+        ]
+      },
+      "id": "node/13603196368"
+    }
+  ]
+}
